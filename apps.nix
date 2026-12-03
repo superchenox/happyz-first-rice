@@ -20,7 +20,14 @@
     # File Manager
     nemo-with-extensions
     # Utils
-    #none rn,add your distro utils here
+    # Add your distro utils here
+    localsend
+    keepassxc
+    cryptomator
+    bitwarden-desktop
+    bitwarden-cli
+    protonmail-desktop
+    proton-pass
     # App Launcher
     wofi
     # Flatpak (add the flathub repo dumbass)
