@@ -15,6 +15,7 @@
     # Browsers
     tor-browser
     firefox
+    librewolf
     # Development
     zed-editor
     # File Manager
@@ -30,6 +31,7 @@
     proton-pass
     # App Launcher
     wofi
+    rofi
     # Flatpak (add the flathub repo dumbass)
     flatpak
   ];
