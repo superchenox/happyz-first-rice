@@ -60,9 +60,8 @@
     wget
     file
     unzip
-    ptyxis
+    kitty
     alacritty
-    ghostty
     util-linux
     micro
     foot
@@ -78,5 +77,5 @@
   };
   nixpkgs.config.allowUnfree = true;
   # DO NOT DELETE!!!!
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }
