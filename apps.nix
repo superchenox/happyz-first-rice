@@ -29,11 +29,7 @@
     bitwarden-cli
     protonmail-desktop
     proton-pass
-    # App Launcher
-    wofi
-    rofi
     # Flatpak (add the flathub repo dumbass)
     flatpak
   ];
-  services.flatpak.enable = true;
 }
