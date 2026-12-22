@@ -72,6 +72,12 @@
   ];
   # Bluetooth
   hardware.bluetooth.enable = true;
+  # ZRAM
+  zramSwap = {
+    enable = true;
+    algorithm = "zstd";
+    memoryMax = 8 * 1024 * 1024 * 1024; # 8 GiB
+  };
   # Hardware and unfree packages
   hardware.graphics = {
     enable = true;
