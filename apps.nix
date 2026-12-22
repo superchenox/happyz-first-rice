@@ -14,7 +14,6 @@
     inkscape
     # Browsers
     tor-browser
-    firefox
     librewolf
     # Development
     zed-editor
@@ -23,8 +22,6 @@
     # Utils
     # Add your distro utils here
     localsend
-    keepassxc
-    cryptomator
     bitwarden-desktop
     bitwarden-cli
     protonmail-desktop

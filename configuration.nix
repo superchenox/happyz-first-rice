@@ -65,8 +65,6 @@
     alacritty
     util-linux
     micro
-    foot
-    helix
     yazi
     bluetui
   ];
@@ -76,7 +74,7 @@
   zramSwap = {
     enable = true;
     algorithm = "zstd";
-    memoryMax = 8 * 1024 * 1024 * 1024; # 8 GiB
+    memoryPercent = 100;
   };
   # Hardware and unfree packages
   hardware.graphics = {
