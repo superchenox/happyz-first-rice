@@ -9,6 +9,7 @@
   # Grub Bootloader,not systemd-boot
   boot.loader.systemd-boot.enable = false;
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.loader.efi.efiSysMountPoint = "/boot/efi";
 
   boot.loader.grub = {
     enable = true;
@@ -67,6 +68,7 @@
     foot
     helix
     yazi
+    bluetui
   ];
   # Bluetooth
   hardware.bluetooth.enable = true;
