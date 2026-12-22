@@ -67,6 +67,9 @@
     micro
     yazi
     bluetui
+    xarchiver
+    p7zip
+    unrar
   ];
   # Bluetooth
   hardware.bluetooth.enable = true;
