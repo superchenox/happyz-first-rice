@@ -1,3 +1,4 @@
+# DISCONTINUED: KDE gave me too many headaches. Kept for reference only, do not import.
 { lib, pkgs, ... }:
 
 {
