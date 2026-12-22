@@ -2,8 +2,12 @@
 
 {
   fonts.packages = with pkgs; [
-    space-grotesk
     iosevka
-    sono
+    (google-fonts.override {
+      fonts = [
+        "SpaceGrotesk"
+        "Sono"
+      ];
+    })
   ];
 }
