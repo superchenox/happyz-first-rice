@@ -32,4 +32,5 @@
     # Flatpak (add the flathub repo dumbass)
     flatpak
   ];
+  services.flatpak.enable = true;
 }
