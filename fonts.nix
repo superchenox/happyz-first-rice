@@ -2,7 +2,7 @@
 
 {
   fonts.packages = with pkgs; [
-    iosevka
+    nerd-fonts.iosevka
     (google-fonts.override {
       fonts = [
         "SpaceGrotesk"
