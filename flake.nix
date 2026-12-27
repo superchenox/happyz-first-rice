@@ -9,7 +9,7 @@
 	};
 	outputs = { self, nixpkgs, home-manager, ... }: {
 		nixosConfigurations.nixos-btw = nixpkgs.lib.nixosSystem {
-			system = "86_64-linux";
+			system = "x86_64-linux";
 			modules = [
 				./configuration.nix
 				home-manager.nixosModules.home-manager
