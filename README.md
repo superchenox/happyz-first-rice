@@ -9,7 +9,7 @@ My NixOS config, split into modules, Built for stability and peace of mind. if I
 | `configuration.nix` | Base system: GRUB (not systemd-boot very mid), NetworkManager, user, locale/keyboard (ABNT2), Bluetooth, essential CLI tools, 32-bit graphics enabled |
 | `nvidia.nix` | NVIDIA open kernel modules, PRIME offload, Vulkan tools |
 | `steam.nix` | Steam via `programs.steam.enable` |
-| `apps.nix` | Daily apps: mpv, Shotcut, OBS, Krita, Inkscape, LibreWolf, Tor Browser, LocalSend, Bitwarden, Flatpak |
+| `apps.nix` | Daily apps: mpv, Shotcut, OBS, Krita, Inkscape, Firefox, Tor Browser, LocalSend, Bitwarden, Flatpak |
 | `kde.nix` | Plasma 6 with a lot of bloat excluded (didnt work) (legacy — KDE is shit, XFCE is the plan) |
 
 ## Status
