@@ -34,7 +34,7 @@
   	enable = true;
   	languagePacks = [ "en-US"];
   	preferences = {
-  		"privacy.resistFingerpriting" = true;
+  		"privacy.resistFingerprinting" = true;
   	};
   	policies = {
   		DisableTelemetry = true;
