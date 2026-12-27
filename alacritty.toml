@@ -1,0 +1,18 @@
+[window]
+opacity = 0.85
+blur = true
+
+[font]
+size = 12.0
+
+[font.normal]
+family = "Iosevka Nerd Font Propo"
+style = "Heavy Oblique"
+
+[font.bold]
+family = "Iosevka Nerd Font Propo"
+style = " Heavy Oblique"
+
+[font.italic]
+family = "Iosevka Nerd Font Propo"
+style = " Heavy Oblique"
