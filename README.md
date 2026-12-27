@@ -17,7 +17,6 @@ My NixOS config, split into modules, Built for stability and peace of mind. if I
 Work in progress. The modules exist but are **not imported yet** in `configuration.nix` — that's the next step, along with:
 
 - [ ] Pin the NVIDIA driver version so updates don't surprise me
-- [ ] Home Manager + flakes
 - [ ] Add the Flathub remote for Flatpak
 - [ ] Fonts and rice (Partially done,fonts uploaded)
 
