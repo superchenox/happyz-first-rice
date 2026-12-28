@@ -44,7 +44,7 @@
   	}];
   };
   security.sudo.enable = false;
-  nix.settings.experimental-features = [ "nix-command" "flakes" ];
+  nix.settings.experimental-features = [ "nix-command" ];
   # Locales,keyboard,time zones and etc.
   # Time.
   time.timeZone = "America/Sao_Paulo";
