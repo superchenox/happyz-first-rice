@@ -8,7 +8,6 @@
     shotcut
     handbrake
     obs-studio
-    nuclear
     # Office and graphics
     libreoffice
     krita
