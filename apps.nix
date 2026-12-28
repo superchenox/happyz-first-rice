@@ -15,7 +15,6 @@
     inkscape
     # Browsers
     tor-browser
-    ladybird
     # Development
     zed-editor
     # File Manager
