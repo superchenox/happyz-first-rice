@@ -17,5 +17,4 @@
     bibata-cursors
     xwinwrap
   ];
-  programs.thunar.enable = lib.mkForce false;
 }
