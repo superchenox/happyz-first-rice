@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   services.xserver = {
@@ -15,5 +15,10 @@
     xfce4-whiskermenu-plugin
     papirus-icon-theme
     bibata-cursors
+    xwinwrap
   ];
+  environment,xfce.excludePackages = with pkgs; [
+    xfdesktop
+  ];
+  programs.thunar.enable = lib.mkForce false;
 }
