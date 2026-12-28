@@ -17,8 +17,5 @@
     bibata-cursors
     xwinwrap
   ];
-  environment,xfce.excludePackages = with pkgs; [
-    xfdesktop
-  ];
   programs.thunar.enable = lib.mkForce false;
 }
