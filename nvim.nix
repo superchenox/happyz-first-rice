@@ -49,5 +49,6 @@
     vscode-langservers-extracted    # HTML + CSS
     ripgrep                         # busca de texto do telescope
     fd                              # busca de arquivo do telescope
+    tree-sitter                     # CLI exigido pelo nvim-treesitter novo
   ];
 }
