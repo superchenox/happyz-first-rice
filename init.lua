@@ -65,10 +65,14 @@ dashboard.section.buttons.val = {
 }
 alpha.setup(dashboard.config)
 
--- Highlight de sintaxe de verdade (Treesitter)
-require("nvim-treesitter.configs").setup({
-  highlight = { enable = true },
-  indent = { enable = true },
+-- Highlight de sintaxe de verdade (Treesitter, API nova do Neovim 0.12)
+-- O módulo antigo nvim-treesitter.configs não existe mais.
+vim.api.nvim_create_autocmd("FileType", {
+  callback = function(ev)
+    if pcall(vim.treesitter.start, ev.buf) then
+      vim.bo[ev.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+    end
+  end,
 })
 
 -- Autocompletar
