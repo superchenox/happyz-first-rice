@@ -8,6 +8,11 @@
     vimAlias = true;
 
     configure = {
+      # O Neovim embrulhado pelo NixOS ignora ~/.config/nvim/init.lua;
+      # esta linha manda ele carregar o init.lua da home mesmo assim.
+      customRC = ''
+        lua dofile(vim.fn.expand("~/.config/nvim/init.lua"))
+      '';
       packages.myPlugins = with pkgs.vimPlugins; {
         start = [
           # Tema + ícones (precisa de Nerd Font no terminal)
