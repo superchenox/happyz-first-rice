@@ -18,11 +18,8 @@ Work in progress. The modules exist but are **not imported yet** in `configurati
 
 - [ ] Pin the NVIDIA driver version so updates don't surprise me
 - [ ] Add the Flathub remote for Flatpak
-- [ ] Fonts and rice (Partially done,fonts uploaded)
 
 ## Notes
 
 - `hardware-configuration.nix` is generated per machine and is not in this repo.
 - `system.stateVersion` stays untouched, obviously.
-- [-] Kde got deleted,xfce is here
-- [-] Home Manager + flakes
