@@ -1,0 +1,22 @@
+layout {
+    gaps 8
+    center-focused-column "never"
+
+    // Toda janela ja abre ocupando a largura toda (tela cheia-ish)
+    default-column-width { proportion 1.0; }
+
+    // Mod+F alterna entre tela cheia e metade (presets)
+    preset-column-widths {
+        proportion 0.5
+        proportion 1.0
+    }
+
+    focus-ring {
+        width 2
+        active-color "#b8bb26"
+        inactive-color "#504945"
+    }
+    border {
+        off
+    }
+}

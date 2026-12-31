@@ -1,0 +1,8 @@
+// Monitor 60Hz fixo, sem overclock e sem VRR.
+// Sem bloco output = Niri usa o modo nativo do monitor.
+// Se quiser forcar, descobre o nome com: niri msg outputs
+// e descomenta ajustando nome/resolucao:
+// output "eDP-1" {
+//     mode "1920x1080@60.000"
+//     scale 1.0
+// }

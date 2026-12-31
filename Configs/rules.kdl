@@ -1,0 +1,13 @@
+// Regras recomendadas pela doc do Noctalia v5 pro Niri
+window-rule {
+    geometry-corner-radius 12
+    clip-to-geometry true
+}
+
+// Janela de configuracoes do Noctalia flutuando
+window-rule {
+    match app-id="dev.noctalia.Noctalia"
+    open-floating true
+    default-column-width { fixed 1080; }
+    default-window-height { fixed 920; }
+}

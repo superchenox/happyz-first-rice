@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Helium Browser
+Exec=/home/chenz/Apps/helium-0.23.4.1-x86_64.AppImage
+Type=Application
+Categories=Network;WebBrowser;
+Terminal=false
+Icon=net.imput.helium
+Comment=Helium Browser,an fast and privacy focused Browser based on Chromium
+Path=
+StartupNotify=false
+MimeType=x-scheme-handler/unknown;x-scheme-handler/about;x-scheme-handler/https;x-scheme-handler/http;text/html;

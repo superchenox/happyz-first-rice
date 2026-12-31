@@ -1,0 +1,10 @@
+prefer-no-csd
+
+debug {
+    // Permite acoes de notificacao e ativacao de janela pelo Noctalia
+    honor-xdg-activation-with-invalid-serial
+}
+cursor {
+    xcursor-theme "Bibata-Modern-Ice"
+    xcursor-size 24
+}

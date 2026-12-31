@@ -1,0 +1,66 @@
+binds {
+    // --- Ajuda / sessao ---
+    Mod+Shift+Slash { show-hotkey-overlay; }
+    Mod+Shift+E { quit; }
+    Mod+O { toggle-overview; }
+
+    // --- Apps (do teu jeito) ---
+    Mod+D { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+R { spawn "kitty"; }
+    Mod+E { spawn "nemo"; }
+    Mod+B { spawn-sh "exec ~/Apps/helium*.AppImage"; }
+    Mod+Period { spawn-sh "BEMOJI_PICKER_CMD='fuzzel -d' bemoji -t"; }
+
+    // --- Noctalia ---
+    Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
+    Mod+Shift+Comma { spawn-sh "noctalia msg settings-toggle"; }
+    Alt+Tab { spawn-sh "noctalia msg window-switcher hold"; }
+    Alt+Shift+Tab { spawn-sh "noctalia msg window-switcher hold reverse"; }
+
+    // --- Fechar / matar janela ---
+    Mod+Q repeat=false { close-window; }
+    Alt+F4 repeat=false { close-window; }
+
+    // --- Tamanho / flutuante ---
+    Mod+F { maximize-column; }
+    Mod+Shift+F { fullscreen-window; }
+    Mod+T { toggle-window-floating; }
+    Mod+Shift+T { switch-focus-between-floating-and-tiling; }
+
+    // --- Navegar: setas ---
+    // Esquerda/direita = colunas; cima/baixo = janela na coluna ou area
+    Mod+Left  { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up    { focus-window-or-workspace-up; }
+    Mod+Down  { focus-window-or-workspace-down; }
+
+    // --- Mover janela: Alt + setas ---
+    Mod+Alt+Left  { move-column-left; }
+    Mod+Alt+Right { move-column-right; }
+    Mod+Alt+Up    { move-window-up-or-to-workspace-up; }
+    Mod+Alt+Down  { move-window-down-or-to-workspace-down; }
+
+    // --- Areas de trabalho por numero ---
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+Alt+1 { move-column-to-workspace 1; }
+    Mod+Alt+2 { move-column-to-workspace 2; }
+    Mod+Alt+3 { move-column-to-workspace 3; }
+    Mod+Alt+4 { move-column-to-workspace 4; }
+    Mod+Alt+5 { move-column-to-workspace 5; }
+
+    // --- Volume / brilho (Fn+F2/F3 etc.) via Noctalia ---
+    XF86AudioRaiseVolume allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
+    XF86AudioLowerVolume allow-when-locked=true { spawn-sh "noctalia msg volume-down"; }
+    XF86AudioMute        allow-when-locked=true { spawn-sh "noctalia msg volume-mute"; }
+    XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
+    XF86MonBrightnessDown allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+    // --- Screenshot ---
+    Mod+Shift+S { screenshot; }
+    Print { screenshot-screen; }
+    Alt+Print { screenshot-window; }
+}
