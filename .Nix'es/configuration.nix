@@ -9,6 +9,8 @@
   # Grub Bootloader,not systemd-boot
   boot.loader.systemd-boot.enable = false;
   boot.loader.efi.canTouchEfiVariables = true;
+  boot.consoleLogLevel = 3;
+  boot.kernelParams = [ "quiet" "rd.udev.log_level=3" "rd.systemd.show_status=auto" ]; 
 
   boot.loader.grub = {
     enable = true;
