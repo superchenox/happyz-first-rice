@@ -4,12 +4,6 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
-      ./sound.nix
-      ./apps.nix
-      ./fonts.nix
-      ./nvidia.nix
-      ./niri.nix
-      ./steam.nix
     ];
 
   # Grub Bootloader,not systemd-boot
