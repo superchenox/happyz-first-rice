@@ -11,6 +11,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.consoleLogLevel = 3;
   boot.kernelParams = [ "quiet" "rd.udev.log_level=3" "rd.systemd.show_status=auto" ]; 
+  boot.kernelPackages = pkgs.linuxPackages_7_3;
 
   boot.loader.grub = {
     enable = true;
