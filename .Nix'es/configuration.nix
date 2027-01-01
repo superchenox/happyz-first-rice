@@ -9,7 +9,6 @@
   # Grub Bootloader,not systemd-boot
   boot.loader.systemd-boot.enable = false;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.loader.efi.efiSysMountPoint = "/boot/efi";
 
   boot.loader.grub = {
     enable = true;
@@ -21,6 +20,7 @@
   networking.hostName = "nixos-btw"; # Define your hostname.
   # Configure network connections interactively with nmcli or nmtui.
   networking.networkmanager.enable = true;
+  systemd.services.NetworkManager-wait-online.enable = false;
 
   # User
   users.users.chenz = {
